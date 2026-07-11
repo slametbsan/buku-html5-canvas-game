@@ -1,4 +1,4 @@
-# 🚀 Canvas & Kode: Petualangan Membuat Game Web Pertamamu
+# 🚀 HTML5 Canvas Game: Petualangan Membuat Game Web Pertamamu
 
 > **Buku ajar pemrograman game HTML5 Canvas untuk siswa SMK — belajar ngoding sambil bikin game!**
 

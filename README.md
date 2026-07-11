@@ -27,9 +27,9 @@ Coba mainkan game-game yang dibuat di buku ini langsung di browser:
 
 | Game | Demo Live | Deskripsi |
 |------|-----------|-----------|
-| 🏓 **Pong: Kalahkan Komputer!** | [▶️ Mainkan](https://username.github.io/canvas-dan-kode/level2-pong/) | Game tenis klasik dengan AI komputer |
-| ☄️ **Hujan Meteor** | [▶️ Mainkan](https://username.github.io/canvas-dan-kode/level3-meteor/) | Tangkap koin, hindari meteor! |
-| 🚀 **Pertarungan Luar Angkasa** | [▶️ Mainkan](https://username.github.io/canvas-dan-kode/level4-space/) | Game shooting dengan 4 tipe alien |
+| 🏓 **Pong: Kalahkan Komputer!** | [▶️ Mainkan](http://slametbsan.github.io/html5-canvas-game/pong/) | Game tenis klasik dengan AI komputer |
+| ☄️ **Hujan Meteor** | [▶️ Mainkan](https://slametbsan.github.io/html5-canvas-game/meteor/) | Tangkap koin, hindari meteor! |
+| 🚀 **Pertarungan Luar Angkasa** | [▶️ Mainkan](https://slametbsan.github.io/html5-canvas-game/space/) | Game shooting dengan 4 tipe alien |
 
 > 💡 **Catatan:** Ganti URL `username.github.io` dengan URL GitHub Pages Anda setelah deploy.
 
